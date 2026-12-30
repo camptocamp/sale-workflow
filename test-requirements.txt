@@ -1,1 +1,2 @@
 odoo-addon-base_exception @ git+https://github.com/OCA/server-tools.git@refs/pull/3800/head#subdirectory=base_exception
+odoo-addon-base_substate @ git+https://github.com/OCA/server-ux.git@refs/pull/1357/head#subdirectory=base_substate
